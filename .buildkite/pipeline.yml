@@ -1,0 +1,3 @@
+steps:
+  - label: "Linux build"
+    command: bash .buildkite/bench.sh

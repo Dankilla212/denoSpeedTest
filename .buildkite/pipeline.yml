@@ -1,3 +1,7 @@
 steps:
-  - label: "Linux build"
-    command: bash .buildkite/bench.sh
+  - label: "both"
+    command: bash .buildkite/bench.sh both
+  - label: "main"
+    command: bash .buildkite/bench.sh main
+  - label: "extras"
+    command: bash .buildkite/bench.sh extras

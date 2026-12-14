@@ -2,7 +2,11 @@ name: bench
 on: workflow_dispatch
 jobs:
   build:
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [both, main, extras]
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: bash .buildkite/bench.sh
+      - run: bash .buildkite/bench.sh ${{ matrix.part }}
